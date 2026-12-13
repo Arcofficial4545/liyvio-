@@ -1,0 +1,28 @@
+(function () {
+  try {
+    var key = "liyvio-intro-seen-v1";
+    var doc = document.documentElement;
+    var navigation = performance.getEntriesByType("navigation")[0];
+    if (sessionStorage.getItem(key) || (navigation && navigation.type === "back_forward")) return;
+    sessionStorage.setItem(key, "1");
+    if (!matchMedia("(prefers-reduced-motion: no-preference)").matches) return;
+    function finish() {
+      doc.removeAttribute("data-lv-intro");
+      window.removeEventListener("keydown", finish);
+      window.removeEventListener("pointerdown", finish);
+      window.removeEventListener("pagehide", finish);
+      window.removeEventListener("animationend", onEnd);
+    }
+    function onEnd(event) {
+      if (event.animationName === "lv-intro-away") finish();
+    }
+    window.setTimeout(finish, 1250);
+    window.addEventListener("keydown", finish);
+    window.addEventListener("pointerdown", finish);
+    window.addEventListener("pagehide", finish);
+    window.addEventListener("animationend", onEnd);
+    doc.setAttribute("data-lv-intro", "");
+  } catch (_) {
+    document.documentElement.removeAttribute("data-lv-intro");
+  }
+})();

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 120 90">
+  <title>No leads yet</title>
+  <g fill="none" stroke="#191B1D" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 23h-9a4 4 0 0 0-4 4v43a4 4 0 0 0 4 4h38a4 4 0 0 0 4-4v-6m0-28v-9a4 4 0 0 0-4-4h-9"/>
+    <path d="M46 22a2 2 0 0 1 2-2h3a5 5 0 0 1 10 0h3a2 2 0 0 1 2 2v5H46z"/>
+    <path d="M43 34h26m-26 8h26m-26 8h22"/>
+    <circle cx="86" cy="53" r="7"/>
+    <path d="m91 58 6 6"/>
+  </g>
+  <circle cx="73" cy="63" r="9" fill="#12A28C"/>
+  <path d="m73 57 1.7 3.5 3.8.6-2.8 2.7.7 3.8-3.4-1.8-3.4 1.8.7-3.8-2.8-2.7 3.8-.6z" fill="#F8F9FA"/>
+</svg>

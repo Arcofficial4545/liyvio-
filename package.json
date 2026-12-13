@@ -1,0 +1,45 @@
+{
+  "name": "liyvio-website",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Liyvio marketing website and app entry screens (Next.js App Router).",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "check:brand": "node scripts/check-brand.mjs"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.13",
+    "@mdx-js/mdx": "^3.1.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "clsx": "^2.1.1",
+    "github-slugger": "^2.0.0",
+    "gray-matter": "^4.0.3",
+    "lenis": "^1.3.30",
+    "lucide-react": "^1.90.0",
+    "motion": "^15.0.2",
+    "next": "16.5.1",
+    "next-intl": "^4.17.2",
+    "radix-ui": "^1.8.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-hook-form": "^7.93.0",
+    "rehype-slug": "^6.0.0",
+    "remark-gfm": "^4.0.1",
+    "tailwind-merge": "^3.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

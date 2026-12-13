@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "homeTitle": "Liyvio · The AI voice agent that demos your product live",
+    "homeDescription": "Liyvio answers every sales and support call, opens your real website and shows each caller what they need, live, in English, Urdu or Arabic."
+  },
+  "common": {
+    "skip": "Skip to content",
+    "joinPilot": "Join the pilot",
+    "startFree": "Start free",
+    "talkToLiyvio": "Talk to Liyvio",
+    "talkLive": "Talk live",
+    "live": "LIVE",
+    "signIn": "Sign in",
+    "beta": "Beta",
+    "new": "New",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "themeToDark": "Switch to dark theme",
+    "themeToLight": "Switch to light theme",
+    "partial": "Parts of this page are still in English while we finish translating.",
+    "seePricing": "See pricing",
+    "home": "Home",
+    "close": "Close",
+    "copied": "Copied",
+    "copy": "Copy"
+  },
+  "languages": {
+    "en": "English",
+    "ur": "اردو",
+    "ar": "العربية"
+  },
+  "nav": {
+    "label": "Main",
+    "product": "Product",
+    "solutions": "Solutions",
+    "pricing": "Pricing",
+    "research": "Research",
+    "company": "Company",
+    "items": {
+      "liveSessions": {
+        "title": "Live sessions",
+        "desc": "Voice and a real browser in one call."
+      },
+      "setup": {
+        "title": "Smart setup",
+        "desc": "Paste a link, review, go live."
+      },
+      "knowledge": {
+        "title": "Knowledge base",
+        "desc": "Answers only from what you approve."
+      },
+      "languages": {
+        "title": "Languages",
+        "desc": "English and Urdu, with Arabic in beta."
+      },
+      "leads": {
+        "title": "Leads & CRM",
+        "desc": "Scored sessions, synced to HubSpot."
+      },
+      "insights": {
+        "title": "Insights & coaching",
+        "desc": "See where visitors get stuck."
+      },
+      "security": {
+        "title": "Security",
+        "desc": "Guardrails, consent and control."
+      },
+      "saas": {
+        "title": "SaaS & software",
+        "desc": "Turn trial visitors into customers."
+      },
+      "ecommerce": {
+        "title": "Online stores",
+        "desc": "Guide every shopper to the right product."
+      },
+      "education": {
+        "title": "Universities & LMS",
+        "desc": "Help every student find their way."
+      },
+      "about": {
+        "title": "About",
+        "desc": "Who we are and why we build Liyvio."
+      },
+      "research": {
+        "title": "Research",
+        "desc": "Our study against video demos."
+      },
+      "careers": {
+        "title": "Careers",
+        "desc": "Not hiring yet. Say hello anyway."
+      },
+      "contact": {
+        "title": "Contact",
+        "desc": "Talk to the team."
+      },
+      "changelog": {
+        "title": "Changelog",
+        "desc": "What's new in Liyvio."
+      },
+      "blog": {
+        "title": "Blog",
+        "desc": "Notes from the build."
+      }
+    },
+    "panelCta": {
+      "title": "Talk to Liyvio",
+      "desc": "Ask it anything about Liyvio, out loud."
+    }
+  },
+  "announcement": {
+    "text": "Urdu live sessions are open for pilot partners.",
+    "link": "Apply",
+    "dismiss": "Dismiss announcement"
+  },
+  "footer": {
+    "tagline": "Talk to any product. Live.",
+    "label": "Footer",
+    "columns": {
+      "product": "Product",
+      "solutions": "Solutions",
+      "company": "Company",
+      "trust": "Trust"
+    },
+    "links": {
+      "liveSessions": "Live sessions",
+      "setup": "Smart setup",
+      "languages": "Languages",
+      "leads": "Leads & CRM",
+      "insights": "Insights",
+      "pricing": "Pricing",
+      "changelog": "Changelog",
+      "saas": "SaaS & software",
+      "ecommerce": "Online stores",
+      "education": "Universities & LMS",
+      "about": "About",
+      "research": "Research",
+      "careers": "Careers",
+      "contact": "Contact",
+      "blog": "Blog",
+      "security": "Security",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "cookies": "Cookies",
+      "aiPolicy": "AI policy"
+    },
+    "copyright": "© 2026 Liyvio. Built in Lahore, Pakistan.",
+    "status": "Status",
+    "care": "Made with care for every language.",
+    "social": "Liyvio on {network}"
+  },
+  "hero": {
+    "lead": "Liyvio is an AI voice agent for your website. It talks to each visitor, opens the right page and shows the answer.",
+    "titleProblem": "Buyers don't see how it works.",
+    "titleSolution": "Liyvio answers them instantly.",
+    "pains": [
+      "**Buyers** don't see how it works.",
+      "**Shoppers** don't know which to pick.",
+      "**Students** find your software confusing.",
+      "**Customers** wait hours for answers."
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions, answered.",
+    "items": [
+      {
+        "id": "chatbot",
+        "q": "Is Liyvio a chatbot?",
+        "a": "No. Chatbots reply with text. Liyvio talks with your visitor and shows them your real product on screen while it explains."
+      },
+      {
+        "id": "website",
+        "q": "Does it change or break my website?",
+        "a": "No. Liyvio uses your site the way a visitor would, in its own secure browser, and only takes the actions you allow."
+      },
+      {
+        "id": "answers",
+        "q": "Where does it get its answers?",
+        "a": "From the knowledge base you approve: your crawled pages, your edits and your documents. If it doesn't know, it says so and offers a human."
+      },
+      {
+        "id": "languages",
+        "q": "Which languages does it speak?",
+        "a": "English and Urdu fully, with Arabic in beta. Callers can switch language mid-call: Liyvio follows, answers in their language and still completes the task on your site."
+      },
+      {
+        "id": "setup",
+        "q": "How long does setup take?",
+        "a": "Minutes for the first draft. Paste your URL, review what Liyvio found, and add any documents."
+      },
+      {
+        "id": "developer",
+        "q": "Do I need a developer?",
+        "a": "No. You publish with one line of code or a shareable link."
+      },
+      {
+        "id": "data",
+        "q": "What happens to visitor data?",
+        "a": "Sessions are encrypted, recordings need consent, and you control retention and deletion. See Security."
+      },
+      {
+        "id": "cost",
+        "q": "What does it cost?",
+        "a": "[[Free during the pilot]]. After launch you pay for live minutes, not seats. See Pricing."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Give every buyer a live demo, in their language.",
+    "lead": "Set up your agent in minutes.",
+    "leadPilot": "[[Free while we're in pilot.]]",
+    "urlLabel": "Your website address",
+    "urlPlaceholder": "yourwebsite.com",
+    "urlInvalid": "Enter a website address, like yourwebsite.com.",
+    "build": "Build my agent",
+    "orTalk": "or talk to us"
+  },
+  "consent": {
+    "title": "Cookies",
+    "text": "We use essential cookies to run this site. With your permission, we'd also use privacy-friendly analytics to learn which pages help.",
+    "reject": "Reject non-essential",
+    "accept": "Accept",
+    "policy": "Cookie policy"
+  },
+  "waitlist": {
+    "title": "Live sessions open soon",
+    "body": "Leave your email and we'll invite you first.",
+    "email": "Email",
+    "placeholder": "you@company.com",
+    "submit": "Invite me first",
+    "sending": "Sending…",
+    "success": "You're on the list. We'll email you when live sessions open.",
+    "error": "Something went wrong. Please try again.",
+    "invalid": "Enter a valid email address.",
+    "ai": "You'll be talking to an AI guide."
+  },
+  "demo": {
+    "label": "Example of a Liyvio live session",
+    "seeItOn": "See it on:",
+    "pause": "Pause demo",
+    "play": "Play demo",
+    "playAnimation": "Play animation",
+    "scenes": {
+      "saas": "SaaS app",
+      "store": "Online store",
+      "university": "University portal"
+    }
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "This page took a wrong turn.",
+    "lead": "The link may be old, or the page may have moved.",
+    "ask": "Ask Liyvio where to go",
+    "links": "Or head to"
+  }
+}

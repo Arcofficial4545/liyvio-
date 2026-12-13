@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+<title id="title">Liyvio app icon</title>
+<rect width="96" height="96" rx="22" fill="#0D0E10"/>
+<g transform="translate(8.2 12.1) scale(.83)">
+<path d="M8 22H41L53 34 43 44 36 37H23Z M26 44H34L48 58 43 69Z" fill="#F4F6F6"/>
+<path d="M86 19 76 58 67 47 58 56 52 50 63 39 56 32Z M79 27 66 33 75 42Z" fill-rule="evenodd" fill="#12A28C"/>
+</g>
+</svg>

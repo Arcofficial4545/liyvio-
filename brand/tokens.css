@@ -1,0 +1,163 @@
+/* ==========================================================================
+   Liyvio design tokens, v1 (12 Dec 2026)
+   Based on the team's palette, with contrast checked and these additions:
+   accent text, emphasis-band tokens, elevation, radius, spacing, type, motion.
+   Rules: NO gradients anywhere (no linear-/radial-/conic-gradient, no gradient
+   text, borders or glows). Depth comes from surfaces, hairlines and shadows.
+   Dark is the default theme. Light is opt-in via [data-theme="light"].
+   ========================================================================== */
+
+/* ---- Brand fonts (self-hosted, ITF Free Font License; files in /public/fonts) ---- */
+@font-face {
+  font-family: "Author";
+  src: url("/fonts/Author-Variable.woff2") format("woff2");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alpino";
+  src: url("/fonts/Alpino-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+/* Google Sans, Google Sans Code, Noto Nastaliq Urdu and Noto Sans Arabic load from
+   Google Fonts (next/font/google or a <link>). See the build prompt, section 3. */
+
+/* Graphite theme. Dark is the default; light is opt-in via [data-theme="light"]. */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Backgrounds */
+  --bg-canvas: #0D0E10;   --bg-subtle: #131416;   --bg-surface: #18191B;
+  --bg-raised: #222325;   --bg-sunken: #08090B;
+  /* Borders */
+  --border-subtle: #242527; --border: #2F3033; --border-strong: #6A6C6E;
+  /* Text */
+  --text-primary: #F0F0F1; --text-secondary: #BDBEBF; --text-tertiary: #9A9B9D;
+  /* Brand + buttons */
+  --brand: #12A28C;
+  --action: #12A28C; --action-hover: #49C6AE; --action-pressed: #0E9580;
+  --on-action: #0D0E10;
+  --action-subtle: #0E2624; --on-action-subtle: #86DECA;
+  --link: #49C6AE; --focus: #49C6AE;
+  /* Status */
+  --positive: #6DD17F; --negative: #F97770; --warning: #F0BA59; --info: #7CB4FC;
+  --positive-wash: #1A2920; --negative-wash: #2E1D1D; --warning-wash: #2D261A; --info-wash: #1D2531;
+  /* Charts */
+  --chart-1: #12A28C; --chart-2: #338CED; --chart-3: #E76624; --chart-4: #9887EF; --chart-5: #E24D8B;
+  --chart-grid: #242527;
+  /* Emphasis band */
+  --bg-emphasis: #0E2120; --text-on-emphasis: #F0F0F1;
+  --emph-action: #12A28C; --emph-on-action: #0D0E10;
+
+  /* Aliases of the palette above (no new colours) */
+  --accent-text: var(--link);          /* brand-coloured text, readable at any size */
+  --live: var(--action-hover);         /* the "live" dot */
+  --surface-on-emphasis: color-mix(in srgb, var(--brand) 8%, var(--bg-emphasis));
+  --border-on-emphasis: color-mix(in srgb, var(--brand) 20%, var(--bg-emphasis));
+  --text-on-emphasis-secondary: #BDBEBF;
+
+  /* Elevation: dark mode leans on borders, shadows only for floating layers */
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.45);
+  --shadow-window: 0 24px 64px rgba(0, 0, 0, 0.55);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-canvas: #FFFFFF;   --bg-subtle: #F8F9FA;   --bg-surface: #FFFFFF;
+  --bg-raised: #FFFFFF;   --bg-sunken: #F2F3F5;
+  --border-subtle: #E8E9EC; --border: #DEE0E2; --border-strong: #84868A;
+  --text-primary: #191B1D; --text-secondary: #4B4D50; --text-tertiary: #696A6C;
+  --brand: #12A28C;
+  --action: #056D5E; --action-hover: #075549; --action-pressed: #073F35;
+  --on-action: #FFFFFF;
+  --action-subtle: #E9FCF7; --on-action-subtle: #075549;
+  --link: #056D5E; --focus: #0B8673;
+  --positive: #1D7635; --negative: #C22826; --warning: #965719; --info: #2A67BD;
+  --positive-wash: #EBF3ED; --negative-wash: #FAECEB; --warning-wash: #F6F0EA; --info-wash: #ECF1F9;
+  --chart-1: #12A28C; --chart-2: #257DE0; --chart-3: #F47230; --chart-4: #6A4CE2; --chart-5: #EE7FAC;
+  --chart-grid: #E8E9EC;
+  --bg-emphasis: #0D0E10; --text-on-emphasis: #F0F0F1;
+  --emph-action: #12A28C; --emph-on-action: #0D0E10;
+
+  --accent-text: var(--focus);         /* #0B8673, 4.5:1 on white */
+  --live: var(--brand);
+  --surface-on-emphasis: #18191B;
+  --border-on-emphasis: #2F3033;
+  --text-on-emphasis-secondary: #BDBEBF;
+
+  --shadow-xs: 0 1px 2px rgba(13, 14, 16, 0.05);
+  --shadow-sm: 0 1px 2px rgba(13, 14, 16, 0.04), 0 2px 6px rgba(13, 14, 16, 0.05);
+  --shadow-md: 0 1px 2px rgba(13, 14, 16, 0.04), 0 6px 16px rgba(13, 14, 16, 0.07);
+  --shadow-lg: 0 2px 4px rgba(13, 14, 16, 0.04), 0 16px 40px rgba(13, 14, 16, 0.10);
+  --shadow-window: 0 1px 0 rgba(13, 14, 16, 0.04), 0 24px 64px rgba(13, 14, 16, 0.12);
+}
+
+:root {
+  /* Type families: three brand roles, plus mono and script fallbacks */
+  --font-display: "Author", "Google Sans", ui-sans-serif, system-ui, sans-serif;  /* H1–H3, big numbers, prices */
+  --font-sans: "Google Sans", "Google Sans Flex", ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; /* body, UI, buttons, dashboards */
+  --font-brand: "Alpino", "Author", ui-sans-serif, sans-serif;                     /* wordmark + pull quotes ONLY, never digits */
+  --font-mono: "Google Sans Code", ui-monospace, "SFMono-Regular", Menlo, monospace; /* eyebrows, timestamps, action logs, code */
+  --font-urdu: "Noto Nastaliq Urdu", "Noto Sans Arabic", serif;                    /* Urdu display moments */
+  --font-arabic: "Noto Sans Arabic", "Noto Naskh Arabic", sans-serif;               /* Arabic, and Urdu inside dense UI */
+
+  /* Type scale (desktop values; clamp() handles mobile) */
+  --text-display: clamp(2.75rem, 1.6rem + 4.2vw, 4.75rem); /* 44 → 76px, H1 */
+  --text-h2: clamp(2.125rem, 1.5rem + 2.2vw, 3.25rem);     /* 34 → 52px */
+  --text-h3: clamp(1.5rem, 1.25rem + 0.9vw, 1.875rem);     /* 24 → 30px */
+  --text-title: 1.125rem;  /* 18px card titles */
+  --text-lead: 1.1875rem;  /* 19px intro paragraphs */
+  --text-body: 1rem;       /* 16px */
+  --text-small: 0.875rem;  /* 14px */
+  --text-caption: 0.75rem; /* 12px */
+
+  /* Radius */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;   /* buttons, inputs, inner media */
+  --radius-lg: 16px;
+  --radius-xl: 20px;   /* cards */
+  --radius-2xl: 28px;  /* large showcase windows / emphasis bands */
+  --radius-pill: 999px;
+
+  /* Spacing (4px base) */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px;
+  --space-12: 48px; --space-16: 64px; --space-20: 80px; --space-24: 96px; --space-32: 128px;
+
+  /* Layout */
+  --container: 1200px;
+  --container-wide: 1320px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --section-y: clamp(80px, 9vw, 136px);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 140ms;
+  --dur: 240ms;
+  --dur-slow: 420ms;
+
+  /* Layers */
+  --z-nav: 50; --z-popover: 60; --z-modal: 80; --z-toast: 90;
+}
+
+::selection { background: var(--action-subtle); color: var(--on-action-subtle); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--radius-sm); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

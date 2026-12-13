@@ -1,0 +1,43 @@
+/* The explicit Liyvio page theme takes precedence over the system preference. */
+.liyvio-product {
+  container: liyvio-product / inline-size;
+  width: 100%;
+  max-width: 780px;
+  margin-inline: auto;
+  --demo-wide: url("./dark.svg");
+  --demo-narrow: url("./dark-mobile.svg");
+}
+@media (prefers-color-scheme: light) {
+  .liyvio-product {
+    --demo-wide: url("./light.svg");
+    --demo-narrow: url("./light-mobile.svg");
+  }
+}
+[data-theme="light"] .liyvio-product:not([data-theme]), .liyvio-product[data-theme="light"] {
+  --demo-wide: url("./light.svg");
+  --demo-narrow: url("./light-mobile.svg");
+}
+[data-theme="dark"] .liyvio-product:not([data-theme]), .liyvio-product[data-theme="dark"] {
+  --demo-wide: url("./dark.svg");
+  --demo-narrow: url("./dark-mobile.svg");
+}
+.liyvio-product > .liyvio-product-art {
+  display: block;
+  width: 100%;
+  aspect-ratio: 780 / 796;
+  background: var(--demo-wide) center / contain no-repeat;
+}
+@container liyvio-product (max-width: 480px) {
+  .liyvio-product > .liyvio-product-art {
+    aspect-ratio: 414 / 747;
+    background-image: var(--demo-narrow);
+  }
+}
+@supports not (container-type: inline-size) {
+  @media (max-width: 480px) {
+    .liyvio-product > .liyvio-product-art {
+      aspect-ratio: 414 / 747;
+      background-image: var(--demo-narrow);
+    }
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "prompt": "../../prompts/02-liyvio-image-prompts.md",
+  "assets": [
+    {
+      "id": "IMG-01",
+      "alt": "",
+      "size": [
+        1280,
+        800
+      ],
+      "source": "design/source/hero/visitor-university.png",
+      "files": [
+        "/images/hero/visitor-university.avif",
+        "/images/hero/visitor-university.webp"
+      ]
+    },
+    {
+      "id": "IMG-02",
+      "alt": "",
+      "size": [
+        1280,
+        800
+      ],
+      "source": "design/source/hero/visitor-saas.png",
+      "files": [
+        "/images/hero/visitor-saas.avif",
+        "/images/hero/visitor-saas.webp"
+      ]
+    },
+    {
+      "id": "IMG-03",
+      "alt": "",
+      "size": [
+        1280,
+        800
+      ],
+      "source": "design/source/hero/visitor-store.png",
+      "files": [
+        "/images/hero/visitor-store.avif",
+        "/images/hero/visitor-store.webp"
+      ]
+    },
+    {
+      "id": "IMG-04",
+      "alt": "Wireless sport earbuds in charcoal",
+      "size": [
+        1200,
+        1200
+      ],
+      "source": "design/source/demo/store/headphones-charcoal.png",
+      "files": [
+        "/images/demo/store/headphones-charcoal.avif",
+        "/images/demo/store/headphones-charcoal.webp"
+      ]
+    },
+    {
+      "id": "IMG-05",
+      "alt": "Wireless sport earbuds in white",
+      "size": [
+        1200,
+        1200
+      ],
+      "source": "design/source/demo/store/headphones-white.png",
+      "files": [
+        "/images/demo/store/headphones-white.avif",
+        "/images/demo/store/headphones-white.webp"
+      ]
+    },
+    {
+      "id": "IMG-06",
+      "alt": "Wireless sport earbuds in teal",
+      "size": [
+        1200,
+        1200
+      ],
+      "source": "design/source/demo/store/headphones-teal.png",
+      "files": [
+        "/images/demo/store/headphones-teal.avif",
+        "/images/demo/store/headphones-teal.webp"
+      ]
+    },
+    {
+      "id": "IMG-07",
+      "alt": "",
+      "size": [
+        2400,
+        800
+      ],
+      "source": "design/source/demo/university/campus-banner.png",
+      "files": [
+        "/images/demo/university/campus-banner.avif",
+        "/images/demo/university/campus-banner.webp"
+      ]
+    },
+    {
+      "id": "IMG-08",
+      "alt": "A product team discussing their software at a laptop",
+      "size": [
+        2400,
+        1500
+      ],
+      "source": "design/source/solutions/saas.png",
+      "files": [
+        "/images/solutions/saas.avif",
+        "/images/solutions/saas.webp"
+      ]
+    },
+    {
+      "id": "IMG-09",
+      "alt": "An online store owner packing an order in her studio",
+      "size": [
+        2400,
+        1500
+      ],
+      "source": "design/source/solutions/ecommerce.png",
+      "files": [
+        "/images/solutions/ecommerce.avif",
+        "/images/solutions/ecommerce.webp"
+      ]
+    },
+    {
+      "id": "IMG-10",
+      "alt": "Two university students working through their student portal together",
+      "size": [
+        2400,
+        1500
+      ],
+      "source": "design/source/solutions/education.png",
+      "files": [
+        "/images/solutions/education.avif",
+        "/images/solutions/education.webp"
+      ]
+    },
+    {
+      "id": "IMG-11",
+      "alt": "A cursor that took a wrong turn",
+      "size": [
+        960,
+        720
+      ],
+      "source": "design/source/illustrations/404-lost-cursor.png",
+      "files": [
+        "/images/illustrations/404-lost-cursor.svg"
+      ]
+    },
+    {
+      "id": "IMG-12",
+      "alt": "No sessions yet",
+      "size": [
+        640,
+        480
+      ],
+      "files": [
+        "/images/illustrations/empty-sessions.svg"
+      ]
+    },
+    {
+      "id": "IMG-13",
+      "alt": "No leads yet",
+      "size": [
+        640,
+        480
+      ],
+      "files": [
+        "/images/illustrations/empty-leads.svg"
+      ]
+    },
+    {
+      "id": "IMG-14",
+      "alt": "Insights will appear after your first sessions",
+      "size": [
+        640,
+        480
+      ],
+      "files": [
+        "/images/illustrations/empty-insights.svg"
+      ]
+    },
+    {
+      "id": "IMG-15",
+      "alt": "",
+      "size": [
+        2400,
+        1260
+      ],
+      "source": "design/source/blog/cover-template-a.png",
+      "files": [
+        "/images/blog/cover-template-a.avif",
+        "/images/blog/cover-template-a.webp",
+        "/images/blog/cover-template-a.png"
+      ]
+    },
+    {
+      "id": "IMG-16",
+      "alt": "",
+      "size": [
+        2400,
+        1260
+      ],
+      "source": "design/source/blog/cover-template-b.png",
+      "files": [
+        "/images/blog/cover-template-b.avif",
+        "/images/blog/cover-template-b.webp",
+        "/images/blog/cover-template-b.png"
+      ]
+    },
+    {
+      "id": "IMG-17",
+      "alt": "",
+      "size": [
+        2400,
+        1260
+      ],
+      "source": "design/source/blog/cover-template-c.png",
+      "files": [
+        "/images/blog/cover-template-c.avif",
+        "/images/blog/cover-template-c.webp",
+        "/images/blog/cover-template-c.png"
+      ]
+    },
+    {
+      "id": "IMG-18",
+      "size": [
+        2048,
+        2048
+      ],
+      "source": "design/source/brand/icon-mark-exploration.png",
+      "presentation": "design/brand/icon-mark-exploration.png",
+      "usage": "Brand exploration only"
+    },
+    {
+      "id": "IMG-19",
+      "source": "design/source/brand/wordmark-lockup-mock.png",
+      "usage": "Brand exploration only"
+    },
+    {
+      "id": "IMG-20",
+      "alt": "Red brick facade with a geometric lattice window and teal door",
+      "size": [
+        2400,
+        800
+      ],
+      "source": "design/source/about/lahore-illustrative.png",
+      "files": [
+        "/images/about/lahore-illustrative.avif",
+        "/images/about/lahore-illustrative.webp"
+      ],
+      "usage": "Illustrative architectural fallback for Built in Lahore"
+    },
+    {
+      "id": "IMG-21",
+      "alt": "A study participant wearing headphones at a laptop while a researcher takes notes",
+      "size": [
+        2400,
+        1500
+      ],
+      "source": "design/source/research/study-illustrative.png",
+      "files": [
+        "/images/research/study-illustrative.avif",
+        "/images/research/study-illustrative.webp"
+      ],
+      "usage": "Illustrative fallback for the research page until real study photography is available",
+      "caption": "Illustrative"
+    }
+  ]
+}

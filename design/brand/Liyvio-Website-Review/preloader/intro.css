@@ -1,0 +1,58 @@
+/* Render the decorative overlay once on first entry. Load this CSS with the page. */
+.lv-intro {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  place-items: center;
+  pointer-events: none;
+  user-select: none;
+  color: #F7F9F8;
+  background: #0D0E10;
+  --lv-intro-accent: #25CBAE;
+}
+[data-theme="light"] .lv-intro {
+  color: #0D1012;
+  background: #FFFFFF;
+  --lv-intro-accent: #0BA18A;
+}
+.lv-intro svg {
+  display: block;
+  width: clamp(168px, 34vw, 232px);
+  height: auto;
+  overflow: visible;
+}
+.lv-intro .lv-accent { fill: var(--lv-intro-accent); }
+@media (prefers-reduced-motion: no-preference) {
+  html[data-lv-intro] .lv-intro,
+  .lv-intro[data-active] {
+    display: grid;
+    animation: lv-intro-away 1080ms linear both;
+  }
+  .lv-intro .lv-slide { animation: lv-intro-shift 415ms 216ms cubic-bezier(.62,.02,.18,1) both; }
+  .lv-intro .lv-slide path { animation: lv-intro-piece 330ms cubic-bezier(.17,.8,.18,1) both; }
+  .lv-intro .lv-slide path:nth-child(1) { --lv-dx: -36px; --lv-dy: -10px; }
+  .lv-intro .lv-slide path:nth-child(2) { --lv-dx: 0px; --lv-dy: 38px; animation-delay: 45ms; }
+  .lv-intro .lv-slide path:nth-child(3) { --lv-dx: 28px; --lv-dy: -29px; animation-delay: 78ms; }
+  .lv-intro .lv-name {
+    transform-box: fill-box;
+    animation: lv-intro-type 385ms 315ms cubic-bezier(.22,.68,.26,1) both;
+  }
+}
+@keyframes lv-intro-piece {
+  0% { opacity: 0; transform: translate(var(--lv-dx), var(--lv-dy)); }
+  100% { opacity: 1; transform: translate(0, 0); }
+}
+@keyframes lv-intro-shift {
+  from { transform: translateX(171px); }
+  to { transform: translateX(0); }
+}
+@keyframes lv-intro-type {
+  from { opacity: 0; clip-path: inset(-8% 100% -8% -2%); transform: translateX(-22px); }
+  to { opacity: 1; clip-path: inset(-8% -2% -8% -2%); transform: translateX(0); }
+}
+@keyframes lv-intro-away {
+  0%, 76% { opacity: 1; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; }
+}
+@media print { .lv-intro { display: none !important; } }
